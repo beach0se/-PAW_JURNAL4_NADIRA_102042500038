@@ -18,7 +18,7 @@ class DatabaseSeeder extends Seeder
         $dosen = User::updateOrCreate(
             ['email' => 'dosen@celoe.test'],
             [
-                'name' => 'Dr. Ir. Budi Santoso, M.T.',
+                'name' => 'Dr. Ir. Nadira Imut, M.T.',
                 'password' => Hash::make('dosen123'),
                 'role' => 'dosen',
                 'nomor_induk' => '198501012015041001',
@@ -29,7 +29,7 @@ class DatabaseSeeder extends Seeder
         $mahasiswa1 = User::updateOrCreate(
             ['email' => 'mahasiswa@celoe.test'],
             [
-                'name' => 'Ahmad Pratama',
+                'name' => 'Nadira Imut',
                 'password' => Hash::make('mahasiswa123'),
                 'role' => 'mahasiswa',
                 'nomor_induk' => '1301210001',
